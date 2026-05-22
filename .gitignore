@@ -1,0 +1,6 @@
+# Dependencies (pnpm / Node)
+node_modules/
+.pnpm-store/
+
+# pnpm debug logs
+.pnpm-debug.log
